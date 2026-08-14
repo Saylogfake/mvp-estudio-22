@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <g>
+    <circle cx="460" cy="170" r="110" fill="#0D0D0D"/>
+    <circle cx="460" cy="170" r="86" fill="none" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="6"/>
+    <circle cx="460" cy="170" r="62" fill="none" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="4"/>
+  </g>
+  <g fill="none" stroke="#0D0D0D" stroke-width="46" stroke-linecap="round">
+    <path d="M-60,300 C120,230 240,370 380,300 C520,230 640,370 800,300"/>
+    <path d="M-60,440 C120,370 240,510 380,440 C520,370 640,510 800,440"/>
+    <path d="M-60,580 C120,510 240,650 380,580 C520,510 640,650 800,580"/>
+  </g>
+  <g fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-opacity="0.9">
+    <path d="M-60,300 C120,230 240,370 380,300 C520,230 640,370 800,300"/>
+    <path d="M-60,440 C120,370 240,510 380,440 C520,370 640,510 800,440"/>
+    <path d="M-60,580 C120,510 240,650 380,580 C520,510 640,650 800,580"/>
+  </g>
+  <g fill="#FFFFFF" fill-opacity="0.9">
+    <circle cx="120" cy="330" r="5"/>
+    <circle cx="150" cy="300" r="3"/>
+    <circle cx="280" cy="330" r="4"/>
+    <circle cx="210" cy="470" r="5"/>
+    <circle cx="240" cy="440" r="3"/>
+    <circle cx="370" cy="470" r="4"/>
+    <circle cx="160" cy="610" r="4"/>
+    <circle cx="330" cy="580" r="3"/>
+  </g>
+</svg>

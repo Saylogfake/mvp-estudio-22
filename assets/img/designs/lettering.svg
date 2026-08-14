@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <g fill="none" stroke="#0D0D0D">
+    <path d="M200,330 C260,320 320,330 380,330" stroke-width="4" stroke-linecap="round"/>
+    <text x="300" y="430" text-anchor="middle" font-family="'Great Vibes','Segoe Script','Brush Script MT',cursive" font-style="italic" font-size="150" fill="#0D0D0D" stroke="none">forever</text>
+    <path d="M170,470 C240,486 360,486 430,470" stroke-width="4" stroke-linecap="round"/>
+    <path d="M430,470 C442,466 450,472 448,482 C446,492 436,496 430,490 C424,496 414,492 412,482 C410,472 418,466 430,470 Z" stroke-width="3"/>
+    <path d="M430,470 C444,478 452,480 466,476" stroke-width="3" stroke-linecap="round"/>
+    <path d="M468,472 L480,478 M468,472 L474,486" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="170" cy="470" r="4" fill="#0D0D0D" stroke="none"/>
+    <circle cx="236" cy="488" r="3" fill="#0D0D0D" stroke="none"/>
+    <circle cx="364" cy="488" r="3" fill="#0D0D0D" stroke="none"/>
+  </g>
+</svg>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de diseños — STUDIO 22</title>
+  <meta name="description" content="Explorá el catálogo de tatuajes y piercings de STUDIO 22. Filtros por estilo: fine line, blackwork, geométrico, minimalista, lettering y diseños exclusivos.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <meta property="og:title" content="Catálogo — STUDIO 22">
+  <meta property="og:description" content="Descubrí los diseños del estudio y consultá por WhatsApp.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/utilities.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-nav-theme="light">
+
+  <main id="top">
+    <section class="page-hero">
+      <img class="ph-art" src="assets/img/hero-tattoo.svg" alt="" aria-hidden="true">
+      <div class="container">
+        <p class="eyebrow">Catálogo del estudio</p>
+        <h1>Diseños disponibles</h1>
+        <p>Seleccioná las piezas que te interesan, agregalas a tu selección y consultanos por WhatsApp. Todos los diseños se adaptan a tamaño, zona y estilo.</p>
+        <nav class="breadcrumb" aria-label="Migaja de pan">
+          <a href="index.html">Inicio</a>
+          <span aria-hidden="true">/</span>
+          <span>Catálogo</span>
+        </nav>
+      </div>
+    </section>
+
+    <section class="catalog-toolbar" id="catalog-toolbar">
+      <div class="container">
+        <div class="tb-row">
+          <div class="chips" id="category-chips" role="tablist" aria-label="Categorías"></div>
+          <span class="tb-count" id="catalog-count" aria-live="polite"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-designs" id="catalog-grid"></div>
+        <div class="empty-state" id="catalog-empty" hidden>
+          <p>No encontramos diseños con esos filtros.</p>
+          <p>Podés consultarnos por WhatsApp y lo resolvemos juntos.</p>
+          <a class="btn btn--dark btn--sm" href="#" data-wa-default>Consultar por WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter" aria-labelledby="catalog-newsletter-title">
+      <div class="container">
+        <div class="nl-inner section">
+          <div data-reveal>
+            <p class="eyebrow">Sé el primero</p>
+            <h2 id="catalog-newsletter-title">Recibí los nuevos diseños antes que todos.</h2>
+            <p class="nl-sub">Los lanzamientos se anuncian primero por WhatsApp y email.</p>
+          </div>
+          <form class="newsletter-form" data-newsletter-form data-reveal data-reveal-delay="120">
+            <div class="form-row form-row--2">
+              <div class="field field--dark">
+                <label for="c-nl-name">Nombre</label>
+                <input id="c-nl-name" name="name" type="text" autocomplete="name" placeholder="Tu nombre" required>
+              </div>
+              <div class="field field--dark">
+                <label for="c-nl-wa">WhatsApp <span class="muted-dark">(opcional)</span></label>
+                <input id="c-nl-wa" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="+54 9 11 ...">
+              </div>
+            </div>
+            <div class="field field--dark">
+              <label for="c-nl-email">Email</label>
+              <input id="c-nl-email" name="email" type="email" autocomplete="email" placeholder="tu@email.com" required>
+            </div>
+            <label class="check muted-dark">
+              <input type="checkbox" name="consent" required>
+              <span>Acepto recibir novedades y promociones de STUDIO 22.</span>
+            </label>
+            <button class="btn btn--light" type="submit">Suscribirme</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/db-sync.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/whatsapp.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/design-card.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/newsletter.js"></script>
+  <script src="js/catalog.js"></script>
+</body>
+</html>

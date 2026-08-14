@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi cuenta — STUDIO 22</title>
+  <meta name="description" content="Creá tu cuenta en STUDIO 22 para guardar favoritos, armar selecciones y acceder al Club VIP.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/utilities.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-nav-theme="light">
+
+  <main id="top">
+    <div class="auth-wrap">
+      <aside class="auth-panel">
+        <div class="ap-art">
+          <img src="assets/img/hero-tattoo.svg" alt="" aria-hidden="true">
+        </div>
+        <div class="ap-content" data-reveal>
+          <p class="eyebrow">Comunidad</p>
+          <h2>Tu selección, tus favoritos, tu próxima pieza.</h2>
+          <p>Con tu cuenta podés guardar diseños, armar selecciones y acceder a los beneficios del Club VIP cuando estés listo.</p>
+        </div>
+      </aside>
+
+      <div class="auth-form-wrap">
+        <div id="auth-login-view" hidden>
+          <h1>Bienvenido de nuevo</h1>
+          <p class="auth-sub">Ingresá a tu cuenta de STUDIO 22.</p>
+          <button class="btn btn--google btn--block" type="button" data-auth-google>Continuar con Google</button>
+          <div class="auth-alt"><span>o</span></div>
+          <form data-auth-login novalidate>
+            <div class="field">
+              <label for="lg-email">Email</label>
+              <input id="lg-email" name="email" type="email" autocomplete="email" placeholder="tu@email.com" required>
+            </div>
+            <div class="field">
+              <label for="lg-pass">Contraseña</label>
+              <input id="lg-pass" name="password" type="password" autocomplete="current-password" placeholder="••••••••" required>
+            </div>
+            <button class="btn btn--dark btn--block" type="submit">Ingresar</button>
+            <p class="tiny muted" style="margin-top:var(--space-2)">Demo: <strong>demo@studio22.com</strong> / <strong>demo123</strong></p>
+          </form>
+          <p class="auth-switch">¿No tenés cuenta? <button type="button" data-switch="register">Crear cuenta</button></p>
+        </div>
+
+        <div id="auth-register-view" hidden>
+          <h1>Crear cuenta</h1>
+          <p class="auth-sub">Unite a la comunidad de STUDIO 22.</p>
+          <button class="btn btn--google btn--block" type="button" data-auth-google>Continuar con Google</button>
+          <div class="auth-alt"><span>o</span></div>
+          <form data-auth-register novalidate>
+            <div class="field">
+              <label for="rg-name">Nombre</label>
+              <input id="rg-name" name="name" type="text" autocomplete="name" placeholder="Tu nombre" required>
+            </div>
+            <div class="field">
+              <label for="rg-email">Email</label>
+              <input id="rg-email" name="email" type="email" autocomplete="email" placeholder="tu@email.com" required>
+            </div>
+            <div class="field">
+              <label for="rg-wa">WhatsApp <span class="hint">(opcional)</span></label>
+              <input id="rg-wa" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="+54 9 11 ...">
+              <span class="hint">Lo usamos para coordinar tu cita y, si aceptás, enviarte novedades.</span>
+            </div>
+            <div class="field">
+              <label for="rg-pass">Contraseña</label>
+              <input id="rg-pass" name="password" type="password" autocomplete="new-password" placeholder="Mínimo 6 caracteres" required>
+            </div>
+            <label class="check">
+              <input type="checkbox" name="comms" checked>
+              <span>Acepto recibir novedades y promociones de STUDIO 22.</span>
+            </label>
+            <button class="btn btn--dark btn--block" type="submit">Crear mi cuenta</button>
+          </form>
+          <p class="auth-switch">¿Ya tenés cuenta? <button type="button" data-switch="login">Ingresar</button></p>
+        </div>
+
+        <p class="legal-note" data-reveal>
+          <strong>Prototipo.</strong> La autenticación real (Google + email/password) se conectará al backend. En este prototipo la cuenta se guarda en tu navegador.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/db-sync.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/whatsapp.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/design-card.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

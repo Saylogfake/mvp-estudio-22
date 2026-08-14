@@ -1,0 +1,44 @@
+:root {
+  --c-white: #FFFFFF;
+  --c-ink: #0D0D0D;
+  --c-surface: #121212;
+  --c-card: #141414;
+  --c-gray: #E5E5E5;
+  --c-gray-2: #888888;
+  --c-line-dark: rgba(255, 255, 255, 0.1);
+  --c-line-light: rgba(13, 13, 13, 0.12);
+  --c-wa: #25D366;
+  --c-wa-soft: rgba(37, 211, 102, 0.9);
+
+  --font-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Inter", "Helvetica Neue", Arial, sans-serif;
+
+  --fs-xs: 0.72rem;
+  --fs-sm: 0.82rem;
+  --fs-md: 0.95rem;
+  --fs-lg: 1.1rem;
+  --fs-xl: 1.35rem;
+  --fs-2xl: clamp(1.7rem, 4vw, 2.6rem);
+  --fs-3xl: clamp(2.2rem, 6vw, 3.6rem);
+  --fs-4xl: clamp(2.8rem, 8vw, 5.4rem);
+  --fs-5xl: clamp(3.4rem, 11vw, 7.5rem);
+
+  --ls-tight: -0.03em;
+  --ls-wide: 0.28em;
+  --ls-wider: 0.42em;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 40px;
+  --space-5: 64px;
+  --space-6: 96px;
+
+  --header-h: 72px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur: 0.4s;
+}

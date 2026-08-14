@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería — STUDIO 22</title>
+  <meta name="description" content="Trabajos realizados en STUDIO 22: tattoos, piercings, fine line, blackwork, healing y joyería. Portfolio visual del estudio.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <meta property="og:title" content="Galería — STUDIO 22">
+  <meta property="og:description" content="Portfolio de trabajos del estudio.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/utilities.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-nav-theme="light">
+
+  <main id="top">
+    <section class="page-hero">
+      <img class="ph-art" src="assets/img/hero-tattoo.svg" alt="" aria-hidden="true">
+      <div class="container">
+        <p class="eyebrow">Portfolio</p>
+        <h1>Galería de trabajos</h1>
+        <p>Piezas realizadas en el estudio. Cada imagen muestra el resultado real sobre la piel, desde la línea fina hasta el blackwork y la joyería.</p>
+        <nav class="breadcrumb" aria-label="Migaja de pan">
+          <a href="index.html">Inicio</a>
+          <span aria-hidden="true">/</span>
+          <span>Galería</span>
+        </nav>
+      </div>
+    </section>
+
+    <section class="section section--tight" style="padding-bottom:var(--space-2)">
+      <div class="container">
+        <div class="chips" id="gallery-chips"></div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="gallery-masonry" id="gallery-grid"></div>
+        <div class="empty-state" id="gallery-empty" hidden>
+          <p>No hay trabajos en esa categoría todavía.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/db-sync.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/whatsapp.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/design-card.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/gallery.js"></script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto — STUDIO 22</title>
+  <meta name="description" content="Contactate con STUDIO 22. WhatsApp, Instagram, ubicación, horarios y formulario de contacto para agendar tu cita de tatuaje o piercing.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <meta property="og:title" content="Contacto — STUDIO 22">
+  <meta property="og:description" content="Hablar con STUDIO 22.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/utilities.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-nav-theme="light">
+
+  <main id="top">
+    <section class="page-hero">
+      <img class="ph-art" src="assets/img/hero-tattoo.svg" alt="" aria-hidden="true">
+      <div class="container">
+        <p class="eyebrow">Contacto</p>
+        <h1>Hablemos de tu próxima pieza</h1>
+        <p>Consultas, presupuestos y reservas. Respondemos de martes a sábado, en el día.</p>
+        <nav class="breadcrumb" aria-label="Migaja de pan">
+          <a href="index.html">Inicio</a>
+          <span aria-hidden="true">/</span>
+          <span>Contacto</span>
+        </nav>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-grid" id="contact-cards"></div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="split">
+          <div data-reveal>
+            <p class="eyebrow">Formulario</p>
+            <h2 class="fs-title" style="margin-bottom:var(--space-2)">Envianos tu consulta</h2>
+            <p class="muted" style="margin-bottom:var(--space-3);max-width:440px">Completá el formulario y se abrirá WhatsApp con tu mensaje listo para enviar. Respondemos lo antes posible.</p>
+            <form class="contact-form" data-contact-form>
+              <div class="form-row form-row--2">
+                <div class="field">
+                  <label for="ct-name">Nombre</label>
+                  <input id="ct-name" name="name" type="text" autocomplete="name" placeholder="Tu nombre" required>
+                </div>
+                <div class="field">
+                  <label for="ct-wa">WhatsApp <span class="hint">(opcional)</span></label>
+                  <input id="ct-wa" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="+54 9 11 ...">
+                </div>
+              </div>
+              <div class="field">
+                <label for="ct-email">Email</label>
+                <input id="ct-email" name="email" type="email" autocomplete="email" placeholder="tu@email.com" required>
+              </div>
+              <div class="field">
+                <label for="ct-topic">Tema</label>
+                <select id="ct-topic" name="topic">
+                  <option value="tatuaje">Tatuaje</option>
+                  <option value="piercing">Piercing</option>
+                  <option value="club-vip">Club VIP</option>
+                  <option value="otro">Otro</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="ct-msg">Mensaje</label>
+                <textarea id="ct-msg" name="message" placeholder="Contanos qué tenés en mente..." required></textarea>
+              </div>
+              <button class="btn btn--dark btn--block" type="submit">Enviar por WhatsApp</button>
+              <p class="tiny muted" style="margin-top:var(--space-2)">Al enviar, tus datos se incluyen en el mensaje de WhatsApp. No almacenamos nada en este prototipo.</p>
+            </form>
+          </div>
+          <div data-reveal data-reveal-delay="120">
+            <p class="eyebrow">El estudio</p>
+            <h2 class="fs-title" style="margin-bottom:var(--space-2)">Dónde estamos</h2>
+            <div class="map-embed" id="map-embed" role="img" aria-label="Mapa de ubicación del estudio">
+              <span>Mapa — Av. Alvear 22, Palermo</span>
+            </div>
+            <p class="small muted" style="margin-top:var(--space-2)">
+              Trabajamos con cita previa. Si pasás por la zona, escribinos antes para coordinar una visita.
+            </p>
+            <a class="btn btn--ghost" style="margin-top:var(--space-2)" href="#" data-wa-booking>Agendar cita</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/db-sync.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/whatsapp.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/design-card.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/contacto.js"></script>
+</body>
+</html>

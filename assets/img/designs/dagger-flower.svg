@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <g fill="none" stroke="#0D0D0D">
+    <path d="M300,110 L336,420 L300,462 L264,420 Z" stroke-width="7" stroke-linejoin="round"/>
+    <line x1="300" y1="120" x2="300" y2="440" stroke-width="3"/>
+    <line x1="223" y1="470" x2="377" y2="470" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="223" cy="470" r="8" stroke-width="4"/>
+    <circle cx="377" cy="470" r="8" stroke-width="4"/>
+    <rect x="284" y="478" width="32" height="122" rx="6" stroke-width="6"/>
+    <line x1="284" y1="498" x2="316" y2="514" stroke-width="4"/>
+    <line x1="284" y1="524" x2="316" y2="540" stroke-width="4"/>
+    <line x1="284" y1="550" x2="316" y2="566" stroke-width="4"/>
+    <line x1="284" y1="576" x2="316" y2="592" stroke-width="4"/>
+    <circle cx="300" cy="624" r="15" stroke-width="6"/>
+    <circle cx="300" cy="452" r="62" stroke-width="4"/>
+    <circle cx="300" cy="452" r="38" stroke-width="3"/>
+    <circle cx="300" cy="452" r="16" stroke-width="3"/>
+    <path d="M238,452 C238,420 258,404 300,404" stroke-width="3"/>
+    <path d="M362,452 C362,420 342,404 300,404" stroke-width="3"/>
+    <path d="M244,468 C250,452 262,444 280,442" stroke-width="4"/>
+    <path d="M356,468 C350,452 338,444 320,442" stroke-width="4"/>
+  </g>
+</svg>

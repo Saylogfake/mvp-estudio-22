@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <g fill="none" stroke="#0D0D0D" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M190,320 C185,250 240,215 285,235 C330,255 330,315 300,340 C280,358 230,360 215,340 C200,320 193,345 190,320 Z" stroke-width="6"/>
+    <line x1="250" y1="250" x2="310" y2="330" stroke-width="12"/>
+    <circle cx="250" cy="250" r="11" stroke-width="6"/>
+    <circle cx="310" cy="330" r="11" stroke-width="6"/>
+    <circle cx="250" cy="250" r="3.5" fill="#0D0D0D" stroke="none"/>
+    <circle cx="310" cy="330" r="3.5" fill="#0D0D0D" stroke="none"/>
+    <circle cx="380" cy="430" r="48" stroke-width="10"/>
+    <circle cx="380" cy="382" r="10" stroke-width="5"/>
+    <circle cx="380" cy="430" r="12" stroke-width="0" fill="#0D0D0D"/>
+    <circle cx="330" cy="352" r="3" fill="#0D0D0D" stroke="none"/>
+    <path d="M120,150 L134,150 M127,143 L127,157" stroke-width="3"/>
+    <path d="M470,560 L484,560 M477,553 L477,567" stroke-width="3"/>
+    <path d="M520,180 L532,180 M526,174 L526,186" stroke-width="3"/>
+    <circle cx="140" cy="540" r="3" fill="#0D0D0D" stroke="none"/>
+    <circle cx="480" cy="250" r="3" fill="#0D0D0D" stroke="none"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <g fill="none" stroke="#0D0D0D" stroke-linejoin="round" stroke-linecap="round">
+    <polygon points="300,300 358,337 358,413 300,450 242,413 242,337" stroke-width="7"/>
+    <line x1="300" y1="375" x2="300" y2="300" stroke-width="4"/>
+    <line x1="300" y1="375" x2="358" y2="337" stroke-width="4"/>
+    <line x1="300" y1="375" x2="358" y2="413" stroke-width="4"/>
+    <line x1="300" y1="375" x2="300" y2="450" stroke-width="4"/>
+    <line x1="300" y1="375" x2="242" y2="413" stroke-width="4"/>
+    <line x1="300" y1="375" x2="242" y2="337" stroke-width="4"/>
+    <circle cx="300" cy="375" r="10" stroke-width="5"/>
+    <path d="M242,337 L248,288 L258,252 L274,292 Z" fill="#0D0D0D" stroke-width="0"/>
+    <path d="M300,300 L345,255 L340,250 Z" fill="#0D0D0D" stroke-width="0"/>
+    <path d="M358,337 L432,300 L436,300 L424,356 Z" fill="#0D0D0D" stroke-width="0"/>
+    <path d="M358,413 L432,450 L424,430 L418,430 Z" fill="#0D0D0D" stroke-width="0"/>
+    <path d="M300,450 L345,505 L338,505 L316,472 Z" fill="#0D0D0D" stroke-width="0"/>
+    <path d="M242,413 L180,450 L176,430 L198,380 Z" fill="#0D0D0D" stroke-width="0"/>
+    <path d="M242,337 L165,310 L160,320 L190,372 Z" fill="#0D0D0D" stroke-width="0"/>
+    <path d="M300,288 L300,262 M300,244 L300,222" stroke-width="5"/>
+    <circle cx="300" cy="218" r="7" stroke-width="5"/>
+    <path d="M260,210 L262,226 M240,212 L256,218" stroke-width="4"/>
+    <circle cx="236" cy="212" r="4" fill="#0D0D0D" stroke-width="0"/>
+  </g>
+</svg>

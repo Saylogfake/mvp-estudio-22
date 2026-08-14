@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <g fill="none" stroke="#0D0D0D" stroke-width="4" stroke-linecap="round">
+    <line x1="150" y1="220" x2="260" y2="180" stroke-width="3"/>
+    <line x1="260" y1="180" x2="320" y2="260" stroke-width="3"/>
+    <line x1="320" y1="260" x2="420" y2="240" stroke-width="3"/>
+    <line x1="420" y1="240" x2="470" y2="330" stroke-width="3"/>
+    <line x1="470" y1="330" x2="380" y2="380" stroke-width="3"/>
+    <line x1="380" y1="380" x2="290" y2="340" stroke-width="3"/>
+    <line x1="290" y1="340" x2="320" y2="260" stroke-width="3"/>
+    <line x1="290" y1="340" x2="210" y2="420" stroke-width="3"/>
+    <line x1="210" y1="420" x2="300" y2="480" stroke-width="3"/>
+    <line x1="300" y1="480" x2="400" y2="470" stroke-width="3"/>
+    <line x1="400" y1="470" x2="380" y2="380" stroke-width="3"/>
+    <line x1="300" y1="480" x2="330" y2="560" stroke-width="3"/>
+    <line x1="330" y1="560" x2="420" y2="570" stroke-width="3"/>
+    <g>
+      <path d="M136,220 L164,220 M150,206 L150,234"/>
+      <circle cx="150" cy="220" r="3.5" fill="#0D0D0D" stroke="none"/>
+      <path d="M246,180 L274,180 M260,166 L260,194"/>
+      <circle cx="260" cy="180" r="3.5" fill="#0D0D0D" stroke="none"/>
+      <path d="M306,260 L334,260 M320,246 L320,274"/>
+      <circle cx="320" cy="260" r="3.5" fill="#0D0D0D" stroke="none"/>
+      <path d="M406,240 L434,240 M420,226 L420,254"/>
+      <circle cx="420" cy="240" r="3.5" fill="#0D0D0D" stroke="none"/>
+      <path d="M456,330 L484,330 M470,316 L470,344"/>
+      <circle cx="470" cy="330" r="3.5" fill="#0D0D0D" stroke="none"/>
+      <path d="M366,380 L394,380 M380,366 L380,394"/>
+      <circle cx="380" cy="380" r="3.5" fill="#0D0D0D" stroke="none"/>
+      <path d="M276,340 L304,340 M290,326 L290,354"/>
+      <circle cx="290" cy="340" r="3.5" fill="#0D0D0D" stroke="none"/>
+      <path d="M196,420 L224,420 M210,406 L210,434"/>
+      <circle cx="210" cy="420" r="3.5" fill="#0D0D0D" stroke="none"/>
+      <path d="M286,480 L314,480 M300,466 L300,494"/>
+      <circle cx="300" cy="480" r="3.5" fill="#0D0D0D" stroke="none"/>
+      <path d="M386,470 L414,470 M400,456 L400,484"/>
+      <circle cx="400" cy="470" r="3.5" fill="#0D0D0D" stroke="none"/>
+    </g>
+    <g stroke-width="3">
+      <path d="M316,560 L344,560 M330,546 L330,574"/>
+      <circle cx="330" cy="560" r="3" fill="#0D0D0D" stroke="none"/>
+      <path d="M406,570 L434,570 M420,556 L420,584"/>
+      <circle cx="420" cy="570" r="3" fill="#0D0D0D" stroke="none"/>
+    </g>
+    <circle cx="140" cy="300" r="2.5" fill="#0D0D0D" stroke="none"/>
+    <circle cx="500" cy="420" r="2.5" fill="#0D0D0D" stroke="none"/>
+    <circle cx="120" cy="480" r="2.5" fill="#0D0D0D" stroke="none"/>
+    <circle cx="520" cy="200" r="2.5" fill="#0D0D0D" stroke="none"/>
+  </g>
+</svg>

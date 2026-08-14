@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <circle cx="600" cy="520" r="380" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="3"/>
+  <circle cx="600" cy="520" r="330" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="2" stroke-dasharray="3 14"/>
+  <line x1="600" y1="70" x2="600" y2="660" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="3"/>
+  <path d="M600,620 L612,696 L588,696 Z" fill="#FFFFFF" fill-opacity="0.85"/>
+  <circle cx="600" cy="70" r="8" fill="#FFFFFF" fill-opacity="0.9"/>
+  <line x1="190" y1="520" x2="1010" y2="520" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1.5"/>
+  <line x1="600" y1="520" x2="600" y2="520" stroke="#FFFFFF"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2">
+    <path d="M300,150 L322,150 M311,139 L311,161"/>
+    <path d="M900,240 L920,240 M910,230 L910,250"/>
+    <path d="M250,650 L268,650 M259,641 L259,659"/>
+    <path d="M940,600 L958,600 M949,591 L949,609"/>
+    <path d="M120,420 L138,420 M129,411 L129,429"/>
+    <path d="M460,70 L478,70 M469,61 L469,79"/>
+    <path d="M820,120 L836,120 M828,112 L828,128"/>
+    <path d="M700,760 L716,760 M708,752 L708,768"/>
+  </g>
+  <g fill="#FFFFFF" fill-opacity="0.7">
+    <circle cx="350" cy="300" r="3"/>
+    <circle cx="760" cy="330" r="2.5"/>
+    <circle cx="480" cy="180" r="2.5"/>
+    <circle cx="300" cy="520" r="3"/>
+    <circle cx="860" cy="500" r="3"/>
+    <circle cx="680" cy="150" r="2"/>
+  </g>
+</svg>
